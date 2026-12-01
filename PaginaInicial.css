@@ -567,6 +567,7 @@ section { padding-block: 108px; }
 .card, .step, details, .final, .about .box { background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025)); border-color: rgba(255,255,255,.12); box-shadow: 0 18px 55px #0002, inset 0 1px #ffffff12; }
 .card:hover { box-shadow: 0 26px 60px #0004, inset 0 1px #ffffff20; }
 .card.feat { background: linear-gradient(135deg, rgba(136, 89, 73, .29), rgba(255,255,255,.035)); }
+.card.other-areas { background: linear-gradient(145deg, rgba(158, 108, 86, .18), rgba(255,255,255,.035)); border-color: rgba(227, 180, 154, .3); }
 .btn-terracota { background: linear-gradient(135deg, #d0a08a, #855547); color: white; }
 .final { background: radial-gradient(ellipse at 50% 0, #9d69542b, transparent 70%), rgba(255,255,255,.04); }
 footer { border-color: #ffffff14; }
